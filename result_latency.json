@@ -1,0 +1,17 @@
+{
+ "extract_flows_per_s": 144703.39792464417,
+ "extract_windows": 6652,
+ "extract_ms_per_window": 1.0388887182801878,
+ "flows_per_window_median": 148.0,
+ "params": 39313,
+ "encoder_ms_batch1_median": 0.5502700000761251,
+ "encoder_ms_batch1_p95": 0.6663996506631521,
+ "encoder_ms_per_window_batch256": 0.019388276171738994,
+ "lgbm_ms_batch1": 0.5933373049992952,
+ "he_packed_ms_per_window": 0.03956715502928532,
+ "shap_ms_median": 5.475054000044111,
+ "lime_ms_median": 6.247382999845286,
+ "pipeline_ms_per_window_no_expl": 1.0978441494812121,
+ "vms_per_core_60s_window": 54652,
+ "alert_cost_ms": 23.444873999778792
+}

@@ -1,0 +1,58 @@
+{
+ "iot": {
+  "captures": 19,
+  "devices": 15,
+  "windows_total": 25958,
+  "windows_nonempty": 22485,
+  "mal": 17000,
+  "ben": 5485,
+  "families": [
+   "Gagfyt",
+   "Hakai",
+   "Hide and Seek",
+   "Linux.Hajime",
+   "Linux.Mirai",
+   "Mirai",
+   "Muhstik",
+   "Okiru",
+   "Torii",
+   "Trojan"
+  ],
+  "mixed_caps": [
+   "CTU-IoT-Malware-Capture-20-1",
+   "CTU-IoT-Malware-Capture-21-1",
+   "CTU-IoT-Malware-Capture-34-1",
+   "CTU-IoT-Malware-Capture-35-1",
+   "CTU-IoT-Malware-Capture-42-1",
+   "CTU-IoT-Malware-Capture-44-1",
+   "CTU-IoT-Malware-Capture-60-1",
+   "CTU-IoT-Malware-Capture-7-1",
+   "CTU-IoT-Malware-Capture-8-1",
+   "CTU-IoT-Malware-Capture-9-1"
+  ],
+  "flows_total": null,
+  "mixed_windows": 10035,
+  "mixed_mal": 4905,
+  "params": 39313
+ },
+ "beth": {
+  "hosts": 13,
+  "windows": 3309,
+  "evil_windows": 26,
+  "test_host_windows": 70
+ },
+ "malmem": {
+  "records_after_dedup": 58027,
+  "duplicates_removed": 569,
+  "features": 52,
+  "malware": 28796,
+  "benign": 29231,
+  "families": 15,
+  "per_cat": {
+   "Spyware": 9797,
+   "Ransomware": 9523,
+   "Trojan": 9476
+  },
+  "params": 45345
+ }
+}

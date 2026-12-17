@@ -1,0 +1,11 @@
+numpy
+pandas
+scipy
+pyarrow==26.0.1
+scikit-learn==1.9.1
+xgboost==3.4.1
+lightgbm==4.7.0
+torch==2.15.0
+opacus==1.6.0
+tenseal==0.3.18
+matplotlib
